@@ -16,6 +16,7 @@ Tools to make and edit videos with an agent. The [video editing guide](../10-gui
 - [Remotion](https://github.com/remotion-dev/remotion) - Makes videos with React code. Check its license before company use.
 - [Remotion Skills](https://github.com/remotion-dev/skills) - Official agent skills for Remotion.
 - [Remocn](https://remocn.dev/) - Ready-made animations, transitions and scenes for Remotion.
+- [Remocn Plugin](https://github.com/Remocn/remocn) - Plugin, skill and MCP server that help an agent plan and write Remotion videos.
 
 ## Video and audio tools
 

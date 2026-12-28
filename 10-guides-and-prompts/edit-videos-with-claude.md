@@ -21,6 +21,8 @@ This guide teaches Claude your video style, and then Claude edits your recording
    Create a reusable video editing skill that follows this style.
    ```
 
+   Claude saves the skill in the `videos` folder, for example in `.claude/skills/my-video-editor/SKILL.md`.
+
 5. Put your recording in `projects`. Ask Claude to edit it with the new skill.
 
    ```text
@@ -35,6 +37,8 @@ Good style rules are exact. Examples:
 - Use 3 words or fewer in each caption.
 - Zoom in on the important lines.
 - Show other footage during long explanations.
+- Add a whoosh sound to each transition.
+- End the video on a hook.
 
 Download only videos that you have permission to use.
 
