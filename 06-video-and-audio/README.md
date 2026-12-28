@@ -9,6 +9,7 @@ Tools to make and edit videos with an agent. The [video editing guide](../10-gui
 - [Lemo Opuscar](https://github.com/lemomo-ai/lemo-opuscar) - Toolbox of 99 film styles that Claude Code makes in code.
 - [Video ShotCraft](https://github.com/Vincentwei1021/video-shotcraft) - Skill with more than 100 shot recipes for product videos in Remotion.
 - [DaVinci Resolve MCP](https://github.com/samuelgursky/davinci-resolve-mcp) - MCP server that connects an agent to DaVinci Resolve Studio.
+- [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) - Lets coding agents cut supplied footage, add captions, and render editable video projects through a CLI or MCP.
 - [Awesome Claude Video Skills](https://github.com/zhuyansen/awesome-claude-video-skills) - List of video skills and toolkits, each with a security grade.
 
 ## Remotion
