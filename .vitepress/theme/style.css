@@ -81,6 +81,14 @@ html .VPLocalSearchBox {
   letter-spacing: -0.01em;
 }
 
+.VPSidebar {
+  scrollbar-width: none;
+}
+
+.VPSidebar::-webkit-scrollbar {
+  display: none;
+}
+
 .VPSidebar .group > .VPSidebarItem > .item > .text {
   font-size: 13px;
   font-weight: 600;
