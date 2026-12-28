@@ -11,6 +11,7 @@ Skills, rules and components that help an agent make interfaces with their own c
 - [Emil Kowalski Skills](https://github.com/emilkowalski/skills) - Rules for UI polish, such as hover states, tooltips and transitions.
 - [Web Design Guidelines](https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines) - Skill by Vercel that reviews an interface against design guidelines.
 - [Make Interfaces Feel Better](https://github.com/jakubkrehel/make-interfaces-feel-better) - Skill for the small details that make an interface feel good.
+- [Logo Design Skill](https://github.com/kaankiziltug/logo-design-skill) - Teaches an agent logo design, with more than 1,400 reference logos.
 
 ## Design systems and components
 

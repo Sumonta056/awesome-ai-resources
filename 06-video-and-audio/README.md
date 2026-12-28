@@ -1,6 +1,6 @@
 # Video and Audio
 
-Tools to make and edit videos with an agent. The [video editing guide](../10-guides-and-prompts/README.md#edit-videos-with-claude) shows how to use them together.
+Tools to make and edit videos with an agent. The [video editing guide](../10-guides-and-prompts/edit-videos-with-claude.md) shows how to use them together.
 
 ## Make videos with an agent
 

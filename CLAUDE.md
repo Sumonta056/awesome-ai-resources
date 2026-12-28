@@ -23,7 +23,8 @@ A public list of AI links and short guides. The markdown files are the only sour
 - Do not add referral links, or links that need a private account.
 - Do not add personal notes or private Notion pages. Links that cannot be public go into `draft.md`, which Git and the site ignore.
 - Use the original address of an article, not a mirror that goes around a paywall.
-- `10-guides-and-prompts` holds guides, not a link list. Link from a guide to a topic folder, and do not repeat an external link.
+- `10-guides-and-prompts` holds guides, not a link list. Each guide has its own file, and its `README.md` has one line for each guide: `- [Name](file-name.md) - Description.` The site sidebar comes from these lines.
+- Link from a guide to a topic folder, and do not repeat an external link.
 - When you add a folder, also add a row to the table in `README.md`, and an icon and a hue in `.vitepress/icons.mjs`.
 
 ## Writing style

@@ -100,7 +100,8 @@ html .VPLocalSearchBox {
 }
 
 .VPSidebar .VPSidebarItem.level-1 .link:hover .text,
-.VPSidebar .VPSidebarItem.level-1.is-active .text {
+.VPSidebar .VPSidebarItem.level-1.is-active > .item .text,
+.VPSidebar .VPSidebarItem.level-2.is-active .text {
   color: var(--vp-c-text-1);
 }
 
@@ -108,12 +109,18 @@ html .VPLocalSearchBox {
   background: var(--vp-c-divider);
 }
 
-.VPSidebar .VPSidebarItem.level-1.is-active .item {
+.VPSidebar .VPSidebarItem.level-1.is-active > .item,
+.VPSidebar .VPSidebarItem.level-2.is-active > .item {
   background: var(--topic-selected);
 }
 
-.VPSidebar .VPSidebarItem.level-1.is-active .text {
+.VPSidebar .VPSidebarItem.level-1.is-active > .item .text,
+.VPSidebar .VPSidebarItem.level-2.is-active .text {
   font-weight: 600;
+}
+
+.VPSidebar .VPSidebarItem.level-2 > .item > .indicator {
+  display: none;
 }
 
 .nav-topic {

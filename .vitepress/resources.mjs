@@ -7,7 +7,12 @@ function html(Token, content) {
   return token
 }
 
+function isGuide(url) {
+  return /^[a-z0-9-]+\.md$/.test(url)
+}
+
 function host(url) {
+  if (isGuide(url)) return ''
   return new URL(url).hostname.replace(/^www\./, '')
 }
 
@@ -38,8 +43,10 @@ function styleLists(state) {
     if (token.type !== 'bullet_list_open' || token.level !== 0) return
     const end = tokens.findIndex((other, at) => at > index && other.type === 'bullet_list_close' && other.level === 0)
     const items = tokens.slice(index, end).filter(({ type }) => type === 'inline')
-    const isLink = ({ children }) =>
-      children[0]?.type === 'link_open' && /^https?:/.test(children[0].attrGet('href')) && children[2]?.type === 'link_close'
+    const isLink = ({ children }) => {
+      const url = children[0]?.type === 'link_open' && children[0].attrGet('href')
+      return url && (/^https?:/.test(url) || isGuide(url)) && children[2]?.type === 'link_close'
+    }
     if (!items.some(isLink)) return
     token.attrJoin('class', 'resources')
     items.forEach((item) => (isLink(item) ? toResourceRow(Token, item) : toTipRow(Token, item)))
@@ -54,10 +61,10 @@ function topicIndex(state) {
   const cells = tokens.slice(start, end).filter(({ type }) => type === 'inline').map(({ content }) => content)
   const block = new Token('html_block', '', 0)
   block.content = `<ul class="topics">${topics
-    .map(({ folder, name, icon: iconName, hue, links }) => {
+    .map(({ folder, name, icon: iconName, hue, links, guides }) => {
       const row = cells.findIndex((cell) => cell.includes(`(${folder}/`))
       const description = row < 0 ? '' : state.md.utils.escapeHtml(cells[row + 1])
-      return `<li style="--topic-hue:${hue}"><span class="resource-icon">${icon(iconName)}</span><span class="resource-body"><a href="./${folder}/">${name}</a><span class="resource-description">${description}</span></span><span class="resource-host">${links ? `${links} links` : 'Guides'}</span></li>`
+      return `<li style="--topic-hue:${hue}"><span class="resource-icon">${icon(iconName)}</span><span class="resource-body"><a href="./${folder}/">${name}</a><span class="resource-description">${description}</span></span><span class="resource-host">${links ? `${links} links` : `${guides.length} guides`}</span></li>`
     })
     .join('')}</ul>\n`
   tokens.splice(start, end - start + 1, block)
@@ -82,7 +89,7 @@ export function resourceMarkdown(md) {
     const path = state.env.relativePath
     const topic = topicForPath(path)
     if (topic) {
-      dropParagraph(state, /^\[Back to contents\]/)
+      dropParagraph(state, /^\[Back to (contents|guides)\]/)
       styleLists(state)
       const title = state.tokens.find(({ type }, index) => type === 'inline' && state.tokens[index - 1].tag === 'h1')
       title?.children.unshift(html(state.Token, `<span class="title-icon">${icon(topic.icon)}</span>`))
