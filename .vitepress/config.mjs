@@ -41,9 +41,13 @@ export default defineConfig({
     sidebar: [
       {
         text: 'Topics',
-        items: topics.map(({ folder, name, icon: iconName, hue }) => ({
+        items: topics.map(({ folder, name, icon: iconName, hue, guides }) => ({
           text: sidebarText(name, iconName, hue),
           link: `/${folder}/`,
+          ...(guides.length && {
+            collapsed: true,
+            items: guides.map(({ title, slug }) => ({ text: title, link: `/${folder}/${slug}` })),
+          }),
         })),
       },
     ],

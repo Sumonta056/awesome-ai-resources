@@ -1,19 +1,26 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
-import { dirname, join } from 'node:path'
+import { basename, dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const online = process.argv.includes('--online')
 const tracking = /[?&](ref|si|pvs|rcm|fbclid|gclid|utm_\w+)=/
-const entry = /^- \[[^\]]+\]\(https?:\/\/[^)\s]+\) - .+\.$/
+const entry = /^- \[[^\]]+\]\((https?:\/\/[^)\s]+|[a-z0-9-]+\.md)\) - .+\.$/
 
 const topics = readdirSync(root)
   .filter((name) => /^\d{2}-/.test(name))
   .map((name) => `${name}/README.md`)
-const files = ['README.md', 'CONTRIBUTING.md', ...topics]
+const guides = topics.flatMap((topic) =>
+  readdirSync(join(root, dirname(topic)))
+    .filter((name) => name.endsWith('.md') && name !== 'README.md')
+    .map((name) => `${dirname(topic)}/${name}`)
+)
+const files = ['README.md', 'CONTRIBUTING.md', ...topics, ...guides]
 
 const normalize = (url) => url.replace(/^https?:\/\/(www\.)?/, '').replace(/[#].*$/, '').replace(/\/$/, '')
-const problems = []
+const problems = guides
+  .filter((guide) => !readFileSync(join(root, dirname(guide), 'README.md'), 'utf8').includes(`](${basename(guide)})`))
+  .map((guide) => `${guide} is not in the README.md of its folder`)
 const seen = new Map()
 const urls = []
 
@@ -28,7 +35,7 @@ for (const file of files) {
         if (!existsSync(join(root, dirname(file), target.split('#')[0]))) problems.push(`${where} missing file ${target}`)
         continue
       }
-      if (!topics.includes(file)) continue
+      if (!topics.includes(file) && !guides.includes(file)) continue
       if (tracking.test(target)) problems.push(`${where} tracking code in ${target}`)
       const key = normalize(target)
       if (seen.has(key)) problems.push(`${where} duplicate of ${seen.get(key)}: ${target}`)

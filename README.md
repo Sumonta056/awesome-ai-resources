@@ -9,15 +9,15 @@ Read and search the list on the site: [sumonta056.github.io/awesome-ai-resources
 | Folder | What you find |
 | --- | --- |
 | [01 Agent Skills](01-agent-skills/README.md) | General skills, skill tests, Spring Boot, Mac apps |
-| [02 Agents and MCP](02-agents-and-mcp/README.md) | Agents, example apps, MCP servers, web access, cost control |
+| [02 Agents and MCP](02-agents-and-mcp/README.md) | Agents, subagents, example apps, MCP servers, cost control |
 | [03 Security](03-security/README.md) | Security audits, pull request reviews, offensive security skills |
 | [04 Design and UI](04-design-and-ui/README.md) | Design systems, skills for better UI, component libraries |
 | [05 Animation and 3D](05-animation-and-3d/README.md) | Blender, Three.js, math animation, pixel effects |
 | [06 Video and Audio](06-video-and-audio/README.md) | Video editors, Remotion, film styles, transcripts, beat detection |
 | [07 Social Media and Marketing](07-social-media-and-marketing/README.md) | Instagram, marketing skills, social media posts |
-| [08 Claude and Learning](08-claude-and-learning/README.md) | Claude documentation, courses, system design, articles |
-| [09 Developer Tools](09-developer-tools/README.md) | Free cloud plans, containers, desk panels, TV cleanup |
-| [10 Guides and Prompts](10-guides-and-prompts/README.md) | Video editing with Claude, code review, prompts, skills for the AI era |
+| [08 Claude and Learning](08-claude-and-learning/README.md) | Claude documentation, courses, system design, articles, videos |
+| [09 Developer Tools](09-developer-tools/README.md) | Code review, free cloud plans, containers, desk panels, TV cleanup |
+| [10 Guides and Prompts](10-guides-and-prompts/README.md) | Claude Code practices, video editing, code review, prompts, skills for the AI era |
 
 ## How to use this list
 

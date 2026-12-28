@@ -13,7 +13,8 @@ export const topics = readdirSync(root, { withFileTypes: true })
     return {
       folder,
       name: source.match(/^# (.+)$/m)[1],
-      links: source.match(/^- \[/gm)?.length ?? 0,
+      links: source.match(/^- \[[^\]]+\]\(https?:/gm)?.length ?? 0,
+      guides: [...source.matchAll(/^- \[([^\]]+)\]\(([a-z0-9-]+)\.md\)/gm)].map(([, title, slug]) => ({ title, slug })),
       ...(topicStyle[folder] ?? fallbackTopic),
     }
   })

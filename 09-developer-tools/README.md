@@ -1,6 +1,12 @@
 # Developer Tools
 
-Useful tools that are not only for AI work.
+Tools for code review, cloud work and your devices.
+
+## Code review and planning
+
+- [Open Code Review](https://github.com/alibaba/open-code-review) - AI code review tool by Alibaba that writes comments on exact lines.
+- [px0](https://github.com/px0-ai/px0) - Fast code viewer in the browser to search and review large projects.
+- [Lavish](https://github.com/kunchenguid/lavish-axi) - Editor for HTML pages that agents make, so that you can plan and give feedback.
 
 ## Cloud and containers
 
