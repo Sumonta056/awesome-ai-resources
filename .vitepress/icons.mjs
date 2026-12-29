@@ -32,6 +32,7 @@ const linkIcons = [
   ['UditAkhourii/adhd', 'line:brain'],
   ['ayghri/i-have-adhd', 'line:list-ordered'],
   ['edit-videos-with-claude.md', 'line:clapperboard'],
+  ['ai-agent-pipeline-for-daily-videos.md', 'line:workflow'],
   ['work-well-with-claude-code.md', 'brand:claude'],
   ['build-with-a-chain-of-skills.md', 'line:link'],
   ['set-up-ai-code-review.md', 'line:git-pull-request'],

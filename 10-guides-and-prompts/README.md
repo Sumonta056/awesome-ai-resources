@@ -8,6 +8,7 @@ Short guides, templates and prompts that you can copy. Each guide has its own pa
 - [Work well with Claude Code](work-well-with-claude-code.md) - Good habits, and what to write in `CLAUDE.md`.
 - [Build with a chain of skills](build-with-a-chain-of-skills.md) - Split a new feature into small skills that run in order.
 - [Set up AI code review](set-up-ai-code-review.md) - Write a `REVIEW.md` that tells the reviewer what matters.
+- [AI agent pipeline for daily videos](ai-agent-pipeline-for-daily-videos.md) - Use agents to research, make, post and improve one short video each day.
 
 ## Prompts and templates
 
