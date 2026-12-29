@@ -17,7 +17,7 @@ Read and search the list on the site: [sumonta056.github.io/awesome-ai-resources
 | [07 Social Media and Marketing](07-social-media-and-marketing/README.md) | Instagram, marketing skills, social media posts, places to launch your app |
 | [08 Claude and Learning](08-claude-and-learning/README.md) | Claude documentation, courses, system design, articles, videos |
 | [09 Developer Tools](09-developer-tools/README.md) | Code review, free cloud plans, containers, desk panels, TV cleanup |
-| [10 Guides and Prompts](10-guides-and-prompts/README.md) | Claude Code practices, video editing, code review, prompts, skills for the AI era |
+| [10 Guides and Prompts](10-guides-and-prompts/README.md) | Claude Code practices, video editing, code review, prompts, security and performance checklists, skills for the AI era |
 
 ## How to use this list
 
