@@ -14,6 +14,11 @@ Short guides, templates and prompts that you can copy. Each guide has its own pa
 - [Parallel agents prompt](parallel-agents-prompt.md) - Split many files between 10 subagents.
 - [Intent document template](intent-document-template.md) - Describe the goal on one page before an agent plans the work.
 
+## Checklists
+
+- [Web app security checklist](web-security-checklist.md) - Check 20 common security risks before you launch your app.
+- [App performance checklist](web-performance-checklist.md) - Check 31 ways to make your app faster.
+
 ## Habits
 
 - [Six skills for the AI era](six-skills-for-the-ai-era.md) - Skills to practice, and questions for each morning.
